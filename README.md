@@ -6,7 +6,7 @@ wip as of 11.29.2026
 
 ### SIGN ATA [HERE](https://celebratorycandies.atabook.org/) NOW!! & COLOR MY [TREE!!](https://colormytree.me/2026/01M8WTZFARV2D1GQPDEFX7NSQW)
 
-#### putting this here too darkshippers, proshippers, idgaf whoever pls dni omg im tired! please! i do not care for ur reasoning dni!! don't involve me please omg :( !!! --> only saying this because my past isnt good with people who do this
+
 
 
 [rentry](https://rentry.co/celebratorycandies) </p> 
