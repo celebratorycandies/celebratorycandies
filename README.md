@@ -6,8 +6,5 @@ wip as of 11.29.2026
 
 ### SIGN ATA [HERE](https://celebratorycandies.atabook.org/) NOW!! & COLOR MY [TREE!!](https://colormytree.me/2026/01M8WTZFARV2D1GQPDEFX7NSQW)
 
-
-
-
-[rentry](https://rentry.co/celebratorycandies) </p> 
+</p> 
 
