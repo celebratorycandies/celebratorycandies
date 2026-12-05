@@ -8,10 +8,6 @@ wip as of 11.29.2026
 
 </p> 
 
-popfetti is just evil asf like we're the same age pls #grow up 
-(ALSO IGNORE MY GMAIL PFP LMFAAAO)
 
-![](https://i.postimg.cc/XNPtjMgb/Screenshot-2026-12-04-at-8-28-28-PM.png)
-![](https://i.postimg.cc/8Cwnxx5Q/Screenshot-2026-12-04-at-8-36-25-PM.png) 
 
 #### FYI :: guysim sorry. i didnt know rentry was bad i have a strawpage in wip right now (12.04.26) & i'll keep the rentry up for now until its completed so u can read my info.. pls 
