@@ -8,3 +8,4 @@ wip as of 11.29.2026
 
 </p> 
 
+guysim sorry. i didnt know rentry was bad i have a strawpage in wip right now (12.04.26) & i'll keep the rentry up for now until its completed so u can read my info.. pls 
