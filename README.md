@@ -1,4 +1,4 @@
-wip as of 11.29.2026
+## wip as of 11.29.2026
 
 
 
@@ -13,6 +13,8 @@ wip as of 11.29.2026
 
 
 <br>
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2Fcelebratorycandies&left_text=party%20poppers&left_color=%23ffa4c0&right_color=%2384d3f4&radius=5&height=25)
 
 ‎<br>
 info  :-)
@@ -37,7 +39,6 @@ txt txt txt
 here
 
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=https%3A%2F%2Fgithub.com%2Fcelebratorycandies&left_text=party%20poppers&left_color=%23ffa4c0&right_color=%2384d3f4&radius=5&height=25)
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=c0dcyy6huv4gzv9g4fp5yni6m&theme=transparent&count=3&width=670&header=0&logo=0&avatar=0&now_playing=0&progress=0&explicit=0&text_color=84d3f4&artist_color=f781ad&meta_color=f8c05c)
 
