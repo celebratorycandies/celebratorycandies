@@ -20,7 +20,7 @@
 ‎<br>
 SIGN ATA [HERE](https://celebratorycandies.atabook.org/) NOW!! & COLOR MY [TREE!!](https://colormytree.me/2026/01M8WTZFARV2D1GQPDEFX7NSQW)
 <br>
-info / info
+yona . cory
 <br>
 <br>
 <img width="580" src="https://github.com/user-attachments/assets/7fb42ac1-de7d-483c-9de5-0bfd0f1b6eb6" />
@@ -31,7 +31,7 @@ info / info
 <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/64264329-abd4-49ff-818f-c7bd420a4782" />
 <br>
 <br>
-txt txt txt
+he.any prns . . june 21
 <br>
 <br>
 <img width="75" height="18" alt="sweet_candy_button" src="https://github.com/user-attachments/assets/51b7ff7b-1fe0-4c8c-b960-1cdcb6800443" />
@@ -50,4 +50,4 @@ here
 
 
 
-#### thank u frankfort for the github read me ^_^ !! <3
+#### thank u frankfort (@sczkat) for the github read me ^_^ !! <3
