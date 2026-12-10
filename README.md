@@ -23,7 +23,7 @@ SIGN ATA [HERE](https://celebratorycandies.atabook.org/) NOW!! & COLOR MY [TREE!
 yona . cory
 <br>
 <br>
-<img width="580" src="https://github.com/user-attachments/assets/7fb42ac1-de7d-483c-9de5-0bfd0f1b6eb6" />
+<img width="580" src="wip" />
 
 
 <br>
