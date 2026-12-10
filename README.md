@@ -41,7 +41,7 @@ here
 
 
 
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=c0dcyy6huv4gzv9g4fp5yni6m&theme=transparent&count=3&width=670&header=0&logo=0&avatar=0&now_playing=0&progress=0&explicit=0&text_color=84d3f4&artist_color=f781ad&meta_color=f8c05c)
+
 
 
 
