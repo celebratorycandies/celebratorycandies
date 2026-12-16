@@ -9,7 +9,7 @@
  
 SIGN ATA [HERE](https://celebratorycandies.atabook.org/) NOW!! & COLOR MY [TREE!!](https://colormytree.me/2026/01M8WTZFARV2D1GQPDEFX7NSQW)
 
-##### i was unaware rentry was bad to use; strawpage is a wip but i will keep the rentry up so people can read my info
+##### straw wip
 
 
 
